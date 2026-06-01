@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local workspace metadata
+.sixth/
+
+# Project docs are kept out of the published repo
+docs/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Runtime artifacts (keep the folders, ignore their contents)
+data/temp/*
+!data/temp/.gitkeep
+data/history/*
+!data/history/.gitkeep
+
+# OS files
+.DS_Store

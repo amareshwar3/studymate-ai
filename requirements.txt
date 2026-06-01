@@ -1,0 +1,21 @@
+# Web UI
+streamlit
+
+# Local LLM client (LM Studio exposes an OpenAI-compatible API).
+# Pinned to the 0.x line, which still provides openai.ChatCompletion.
+openai==0.28.1
+
+# PDF reading / writing
+PyPDF2
+pypdf
+pdfminer.six
+Pillow
+fpdf
+
+# Retrieval-Augmented Generation stack
+langchain
+langchain-community
+sentence-transformers
+transformers
+torch
+faiss-cpu
